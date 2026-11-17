@@ -1,0 +1,16 @@
+*{
+    padding: 0 ;
+    margin: 0;
+}
+.link{
+    text-align: center;
+    justify-content: space-between;
+    display: flex;
+    padding:5px;
+    text-decoration: none;
+    background-color: darkgray;
+}
+a{
+    text-decoration: none;
+    color:black;
+}

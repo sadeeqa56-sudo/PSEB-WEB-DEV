@@ -6,27 +6,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Academic Transcript</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
+<style>
+   header{
+    background-color: aquamarine;
+    justify-content: center;
+ 
+
+   }
+
+</style>
 <body>
 
+     <nav class="link">
+            <a href="#home">Home</a>
+            <a href="#student">Student Information</a>
+            <a href="#academic">Academic Record</a>
+            <a href="#contact">Contact</a>
+    </nav>
+
     <header>
-        <h1>UOS Student Transcript</h1>
+        <h1 >UOS Student Transcript</h1>
         <h2>Department of Software Engineering</h2>
         <p>Official Student Academic Transcript</p>
         <hr>
     </header>
 
-    <img src="SF.png" alt="" width="250" style="border-radius:30px;">
+    <img  src="SF.png" alt="" width="250" style="border-radius:30px;">
    
-    <nav>
-        <ol>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#student">Student Information</a></li>
-            <li><a href="#academic">Academic Record</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ol>
-    </nav>
+   
 
     <hr>
 
@@ -44,7 +54,7 @@
         <section id="student">
             <h2>1. Student Information</h2>
 
-            <table border="1" cellpadding="8">
+            <table border="1" cellpadding="8" style="background-color: rgb(93, 127, 127); color: aliceblue;">
                 <tbody>
                     <tr>
                         <th scope="row">Student Name</th>
@@ -52,7 +62,8 @@
                     </tr>
                     <tr>
                         <th scope="row">Roll Number</th>
-                        <td>565655</td>
+                        
+                        <td>565656</td>
                     </tr>
                     <tr>
                         <th scope="row">Department</th>
@@ -68,7 +79,7 @@
                     </tr>
                     <tr>
                         <th scope="row">Academic Session</th>
-                        <td>2025-2026</td>
+                        <td>2023-2027</td>
                     </tr>
                 </tbody>
             </table>
@@ -208,41 +219,41 @@
                     <p>
                         <label for="student-name">Student Name:</label>
                         <input type="text" id="student-name"
-                            name="student_name" value="Sadeeq Ahmad" required>
+                            name="student_name" value=""  placeholder="Enter your name">
                     </p>
 
                     <p>
                         <label for="father-name">Father Name:</label>
                         <input type="text" id="father-name"
-                            name="father_name" value="Muzafar Said" required>
+                            name="father_name" value="" placeholder="Enter your father name">
                     </p>
 
                     <p>
                         <label for="roll-number">Roll Number:</label>
                         <input type="number" id="roll-number"
-                            name="roll_number" value="565655" required>
+                            name="roll_number" value="" placeholder="Enter your roll number">
                     </p>
 
                     <p>
                         <label for="dob">Date of Birth:</label>
-                        <input type="date" id="dob" name="dob">
+                        <input type="date" id="d" name="dob">
                     </p>
 
                     <p>
                         <strong>Gender:</strong>
 
-                        <input type="radio" id="male"
+                        <input type="radio" id=""
                             name="gender" value="Male">
                         <label for="male">Male</label>
 
-                        <input type="radio" id="female"
+                        <input type="radio" id=""
                             name="gender" value="Female">
                         <label for="female">Female</label>
                     </p>
 
                     <p>
                         <label for="email">Email:</label>
-                        <input type="email" id="email"
+                        <input type="email" id=""
                             name="email" placeholder="Enter your email">
                     </p>
                 </fieldset>
