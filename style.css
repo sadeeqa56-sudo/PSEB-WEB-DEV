@@ -1,16 +1,128 @@
-*{
-    padding: 0 ;
-    margin: 0;
+
+* {
+    box-sizing: border-box;
 }
-.link{
+
+body {
+    margin: 20px;
+    color: #1e293b;
+}
+
+header {
+    background-color: rgb(83, 114, 104);
+    border: groove;
+    padding: 20px;
     text-align: center;
-    justify-content: space-between;
-    display: flex;
-    padding:5px;
-    text-decoration: none;
-    background-color: darkgray;
 }
-a{
-    text-decoration: none;
-    color:black;
+
+
+main {
+    background-color: white;
+    padding: 20px;
 }
+
+
+.section {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 5px;
+   
+}
+
+
+.info-table {
+    background-color: #5d7f7f;
+    color: white;
+    border: 2px solid black;
+    border-collapse: collapse;
+    border-style: groove;
+    width: 100%;
+}
+
+.info-table th,
+.info-table td {
+    border: 1px solid white;
+    padding: 12px;
+    text-align: left;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.table th {
+    background-color: #123456;
+    color: white;
+}
+
+.table td, .table th {
+    border: 1px solid #333;
+    padding: 12px;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #e2e8f0;
+}
+
+.table caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+.result {
+    background-color: #dbeafe;
+    padding: 25px 45px;
+    border-left: 5px solid #123456;
+}
+
+form {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border: 1px solid #b1b894;
+}
+
+fieldset {
+    border: 2px solid #123456;
+    padding: 20px;
+}
+
+legend {
+    color: #123456;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 8px;
+    margin: 5px;
+}
+
+
+
+button {
+    background-color: #123456;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+

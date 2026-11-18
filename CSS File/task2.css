@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: lightblue;
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+header{
+    background-color: darkblue;
+    color: white;
+    padding: 30px;
+    
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+a{
+    color:white;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+
+section{
+    background-color:aqua;
+   padding:30px;
+   
+   text-align: center;
+}
+
+footer{
+    background-color:coral;
+    color: white;
+    padding:20px;
+    
+}
+
+button{
+    background-color:blue;
+    color:white;
+    padding:10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color:darkblue;
+}
+
+p{
+    margin: 20px ;
+    line-height: 1px;
+   
+}

@@ -5,101 +5,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Student Academic Transcript</title>
+
+   
     <link rel="stylesheet" href="style.css">
+
+   
+    <style>
+        body {
+            background-color: #f1f5f9;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #123456;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .H1 {
+            text-align: center;
+        }
+    </style>
 </head>
 
-<style>
-   header{
-    background-color: aquamarine;
-    justify-content: center;
- 
-
-   }
-
-</style>
 <body>
 
-     <nav class="link">
-            <a href="#home">Home</a>
-            <a href="#student">Student Information</a>
-            <a href="#academic">Academic Record</a>
-            <a href="#contact">Contact</a>
-    </nav>
-
     <header>
-        <h1 >UOS Student Transcript</h1>
-        <h2>Department of Software Engineering</h2>
-        <p>Official Student Academic Transcript</p>
-        <hr>
+        <h1 class="H1">UOS Student Transcript</h1>
+        <h2 class="H1">Department of Software Engineering</h2>
+        <p class="H1">Official Student Academic Transcript</p>
     </header>
 
-    <img  src="SF.png" alt="" width="250" style="border-radius:30px;">
-   
-   
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#student">Student Information</a>
+        <a href="#academic">Academic Record</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <hr>
+    <br>
 
- 
+    <img src="SF.png" alt="University Logo" width="150">
+
     <main id="home">
 
-        <h2>STUDENT TRANSCRIPT</h2>
+        <h2 class="H1" style="background-color: #123456; color: white; padding: 15px;"> STUDENT TRANSCRIPT</h2>
 
         <p>
-            This document contains the academic information
-            and examination results of the student.
+            This document contains the academic information and examination results of the student.
         </p>
 
-       
         <section id="student">
-            <h2>1. Student Information</h2>
 
-            <table border="1" cellpadding="8" style="background-color: rgb(93, 127, 127); color: aliceblue;">
+            <h2 class="section">1. Student Information</h2>
+
+            <table class="info-table">
                 <tbody>
                     <tr>
-                        <th scope="row">Student Name</th>
+                        <th>Student Name</th>
                         <td>Sadeeq Ahmad</td>
                     </tr>
                     <tr>
-                        <th scope="row">Roll Number</th>
-                        
+                        <th>Roll Number</th>
                         <td>565656</td>
                     </tr>
                     <tr>
-                        <th scope="row">Department</th>
+                        <th>Department</th>
                         <td>Software Engineering</td>
                     </tr>
                     <tr>
-                        <th scope="row">Program</th>
+                        <th>Program</th>
                         <td>BS Software Engineering</td>
                     </tr>
                     <tr>
-                        <th scope="row">Current Semester</th>
+                        <th>Current Semester</th>
                         <td>7th Semester</td>
                     </tr>
                     <tr>
-                        <th scope="row">Academic Session</th>
+                        <th>Academic Session</th>
                         <td>2023-2027</td>
                     </tr>
                 </tbody>
             </table>
+
         </section>
 
-      
         <section id="academic">
-            <h2>2. Academic Record</h2>
 
-            <table border="1" cellpadding="8">
+            <h2 class="section">2. Academic Record</h2>
+
+            <table class="table">
+
                 <caption>Semester Examination Results</caption>
 
                 <thead>
                     <tr>
-                        <th scope="col">S.No</th>
-                        <th scope="col">Subject Name</th>
-                        <th scope="col">Credit Hours</th>
-                        <th scope="col">Total Marks</th>
-                        <th scope="col">Obtained Marks</th>
-                        <th scope="col">Grade</th>
+                        <th>S.No</th>
+                        <th>Subject Name</th>
+                        <th>Credit Hours</th>
+                        <th>Total Marks</th>
+                        <th>Obtained Marks</th>
+                        <th>Grade</th>
                     </tr>
                 </thead>
 
@@ -154,14 +173,15 @@
                         <th>A</th>
                     </tr>
                 </tfoot>
+
             </table>
+
         </section>
 
-        
         <section>
-            <h2>3. Result Summary</h2>
+            <h2 class="section">3. Result Summary</h2>
 
-            <ul>
+            <ul class="result">
                 <li>Total Marks: 500</li>
                 <li>Obtained Marks: 410</li>
                 <li>Percentage: 82%</li>
@@ -170,9 +190,8 @@
             </ul>
         </section>
 
-       
         <article>
-            <h2>4. Academic Remarks</h2>
+            <h2 class="section">4. Academic Remarks</h2>
 
             <p>
                 The student has successfully completed the
@@ -180,22 +199,20 @@
             </p>
         </article>
 
-        
         <aside>
-            <h3>Important Information</h3>
+            <h3 class="section">Important Information</h3>
 
             <p>
-                This is a sample academic transcript prepared
-                for an HTML assignment.
+                This is a sample academic transcript
+                prepared for an HTML assignment.
             </p>
         </aside>
 
-       
         <section>
-            <h2>Grading Criteria</h2>
+            <h2 class="section">Grading Criteria</h2>
 
             <details>
-                <summary><strong>View Grading Criteria</strong></summary>
+                <summary>View Grading Criteria</summary>
 
                 <ul>
                     <li>A Grade: 80% and above</li>
@@ -207,9 +224,9 @@
             </details>
         </section>
 
-      
         <section id="transcript-form">
-            <h2>5. Student Transcript Form</h2>
+
+            <h2 class="section">5. Student Transcript Form</h2>
 
             <form action="#" method="post">
 
@@ -219,43 +236,44 @@
                     <p>
                         <label for="student-name">Student Name:</label>
                         <input type="text" id="student-name"
-                            name="student_name" value=""  placeholder="Enter your name">
+                            name="student_name" placeholder="Enter your name">
                     </p>
 
                     <p>
                         <label for="father-name">Father Name:</label>
                         <input type="text" id="father-name"
-                            name="father_name" value="" placeholder="Enter your father name">
+                            name="father_name" placeholder="Enter father name">
                     </p>
 
                     <p>
                         <label for="roll-number">Roll Number:</label>
                         <input type="number" id="roll-number"
-                            name="roll_number" value="" placeholder="Enter your roll number">
+                            name="roll_number" placeholder="Enter roll number">
                     </p>
 
                     <p>
                         <label for="dob">Date of Birth:</label>
-                        <input type="date" id="d" name="dob">
+                        <input type="date" id="dob" name="dob">
                     </p>
 
                     <p>
                         <strong>Gender:</strong>
 
-                        <input type="radio" id=""
+                        <input type="radio" id="male"
                             name="gender" value="Male">
                         <label for="male">Male</label>
 
-                        <input type="radio" id=""
+                        <input type="radio" id="female"
                             name="gender" value="Female">
                         <label for="female">Female</label>
                     </p>
 
                     <p>
                         <label for="email">Email:</label>
-                        <input type="email" id=""
+                        <input type="email" id="email"
                             name="email" placeholder="Enter your email">
                     </p>
+
                 </fieldset>
 
                 <br>
@@ -266,12 +284,12 @@
                     <p>
                         <label for="department">Select Department:</label>
 
-                        <select id="department" name="department" required>
+                        <select id="department" name="department">
                             <option value="">Select Department</option>
                             <option value="software">BS Software Engineering</option>
                             <option value="cs">BS Computer Science</option>
-                            <option value="it">BS Information Technology</option>
-                            <option value="ai">BS Artificial Intelligence</option>
+                            <option value="it">BS IT</option>
+                            <option value="ai">BS AI</option>
                         </select>
                     </p>
 
@@ -286,10 +304,11 @@
                             <option value="4">4th Semester</option>
                             <option value="5">5th Semester</option>
                             <option value="6">6th Semester</option>
-                            <option value="7" selected>7th Semester</option>
+                            <option value="7">7th Semester</option>
                             <option value="8">8th Semester</option>
                         </select>
                     </p>
+
                 </fieldset>
 
                 <br>
@@ -298,24 +317,20 @@
                 <button type="reset">Reset Form</button>
 
             </form>
+
         </section>
 
-       
         <section>
-            <h2>6. Student Declaration</h2>
+            <h2 class="section">6. Student Declaration</h2>
 
             <p>
                 I hereby declare that the information provided
-                in this academic record is correct for this
-                sample assignment.
+                in this academic record is correct for this sample assignment.
             </p>
         </section>
 
     </main>
 
-    <hr>
-
-    
     <footer id="contact">
         <h2>University Contact Information</h2>
 
@@ -325,9 +340,7 @@
         </address>
 
         <p>
-            <small>
-                &copy; 2026 University. All Rights Reserved.
-            </small>
+            <small>&copy; 2026 University. All Rights Reserved.</small>
         </p>
     </footer>
 

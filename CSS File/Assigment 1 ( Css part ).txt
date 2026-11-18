@@ -1,0 +1,22 @@
+Assigment 1 ( Css part ) :
+
+1: Create a simple 2 webpage with external CSS demonstrating different styling methods.
+2 : write a steps two create the external css flie.
+3: write the code for internal css.
+4: why we preferd the external css instead of the inline or internal css.
+
+Ans 2 :
+
+1.First create a folder.
+2.Open the folder in VS code.
+3.create 2 html file the name is : assign2 and assign2,about.html.
+4.Create Css file for external css .
+5.Connect the CSS file using the <link> tag.
+
+Ans 4:
+code reasubility: and One CSS file can be used for multiple HTML pages.
+Easy Maintenance: We can change the design of the whole website by editing one CSS file.
+Clean Code: It keeps HTML and CSS separate, making the code easier to read.
+Time Saving: We do not need to write the same CSS code on every webpage.
+Consistency: All webpages can have the same design and layout.
+Better Organization: It makes website development easier to manage.
