@@ -1,0 +1,59 @@
+body {
+    text-align: center;
+    background-color: #eeeeee;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.container {
+    width: 300px;
+    height: 350px;
+    border: 2px solid black;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bat {
+    width: 50px;
+    height: 200px;
+    background-color: burlywood;
+    border-radius: 10px 10px 25px 25px;
+    position: relative;
+
+    transform-origin: bottom center;
+
+    animation: swing 2s infinite ease-in-out;
+}
+
+/* Cricket bat handle */
+.bat::before {
+    content: "";
+    width: 20px;
+    height: 80px;
+    background-color: brown;
+    position: absolute;
+    top: -80px;
+    left: 15px;
+    border-radius: 5px;
+}
+
+/* Bat swing animation */
+@keyframes swing {
+
+    0% {
+        transform: rotate(-30deg);
+    }
+
+    50% {
+        transform: rotate(30deg);
+    }
+
+    100% {
+        transform: rotate(-30deg);
+    }
+
+}
