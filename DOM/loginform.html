@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+    <style> 
+
+      
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #393a3c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container{
+    background-color: rgb(196, 209, 221);
+    padding:30px;
+    border-radius:10px ;
+    width:300px;
+   box-shadow: 1px 1px 30px black;
+}
+.container:hover{
+     background: #b6c8e1;
+}
+
+.label{
+    display: block;
+    margin-bottom:8px;
+}
+
+input{
+    width:100%;
+    padding:6px;
+    margin-bottom: 5px;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+button{
+    width:100%;
+    padding: 4px;
+    background-color:blue;
+    color: #e8eef5;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+     margin-top: 10px;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+
+p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+#emailError, #passwordError {
+    color: red;
+    display: none;
+}
+
+#successlogin{
+    color: green;
+    text-align: center;
+}
+
+</style>
+<body>
+
+
+    <div class="container">
+        <h2>Login Form</h2>
+
+        <form id="myForm">
+
+            <label>Email</label>
+            <input type="text" id="email" placeholder="Enter your email">
+            <p id="emailError"></p>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+            <p id="passwordError"></p>
+
+            <button type="submit">Login</button>
+
+            <p id="Sucesslogin"></p>
+
+        </form>
+    </div>
+
+    <script src="loginform.js"></script>
+</body>
+</html>

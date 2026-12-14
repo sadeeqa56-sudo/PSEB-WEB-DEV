@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+</head>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html,body{
+        width: 100%;
+        height:100%;
+    }
+
+    input{
+        display:block;
+    }
+
+    #main{
+        padding: 30px;
+        width:100%;
+        height: 100%;
+        background-color: rgb(78, 65, 50);
+        display: flex;
+        flex-wrap: wrap;
+        min-width: 100%;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .card{
+       display: inline-block;
+        border:2px solid white;
+        border-radius: 30px;
+        padding: 20px;
+        width:250px;
+        height: 350px;
+        margin-top: 30px;
+        color: white;
+        flex-shrink: 0;
+    }
+    .card p{
+        font-size: 15px;
+        margin-top:10px;
+    }
+
+    .card h5{
+        margin-top: 9px;
+    }
+   .profile{
+    width: 80px;
+    height: 80px;
+    border-radius: 50% ;
+    margin-bottom:20px;
+    overflow: hidden;
+   }
+
+   .profile img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+   }
+
+</style>
+
+<body>
+
+  <div id="main">
+    <form action="">
+        <input type="text" placeholder="Profile fic Link">
+        <input type="text" placeholder="Enter Name">
+        <input type="text" placeholder="Occupation">
+        <input type="text" placeholder="profile info">
+        <input type="submit">
+    </form>
+
+
+    <!-- I will remove this card Beacuse i already made in this card to js , in now i will comment this car -->
+
+    <!-- <div class="card">
+        <div class="profile">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSginAhBhQU7BZrns_M-drwjgy8x5X1hPSmFOnR3gWakA&s=10" alt="">
+        </div>
+        <h3>Sadeeq Ahmad</h3>
+        <h5>Programmer</h5>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio assumenda asperiores quo cumque dolore iusto, molestias alias molestiae non rerum dignissimos repudiandae repellendus doloremque dicta?</p>
+    </div>
+  </div> -->      
+
+       <script src="cardProject.js"></script>
+</body>
+</html>
